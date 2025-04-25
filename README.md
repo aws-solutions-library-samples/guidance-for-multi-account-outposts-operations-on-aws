@@ -49,6 +49,17 @@ This section provides architecture diagrams and describes the components deploye
 <img src="assets/multi-account-outposts-architecture.jpg" alt="Reference Architecture - Multi Account Outposts Operations on AWS">
 </p>
 
+**Architecture steps**
+
+1. The guidance is integrated with AWS IAM Identity Center for authentication purposes. The web UI is hosted in the AWS Account of the AWS Outposts owner account and hosted API using AWS API Gateway, with AWS Web Application Firewall (WAF) for IP-based access control. The AWS Lambda API handler executes changes in the UI.
+2. AWS Outposts rack is shared with Consumer AWS account using AWS Resource Access Manager (RAM). Controlled resources on the Outposts rack such as Amazon EC2, Amazon EBS and Amazon S3 on Outposts are available
+3. Alert thresholds are directly read from and written to the Amazon CloudWatch alert configuration. The solution uses the CloudWatch access role to view and read the alert definitions in the consumer account.
+4. The Event management system is based on AWS EventBridge and operates by routing AWS service notifications (for example: "an EC2 instance has started")
+5. This event invokes the ’Event Processing’ Lambda function and via the LookupRole and retrieves up-to-second accurate usage data from the Consumer account. The Lambda also reads all relevant alert settings from CloudWatch and makes a decision on whether an intervention should occur.
+6. The Event Processing Lambda then sends a message on the Amazon SNS Alert Topic to the ‘Intervention Handler’ Lambda function, which performs remedial actions as applicable.
+7. The CloudWatch alert-based system is triggered directly by CloudWatch when an alerting level is crossed
+
+
 ### Cost
 
 This section is for a high-level cost estimate. Think of a likely straightforward scenario with reasonable assumptions based on the problem the Guidance is trying to solve. Provide an in-depth cost breakdown table in this section below ( you should use AWS Pricing Calculator to generate cost breakdown ).
@@ -70,8 +81,12 @@ The following table provides a sample cost breakdown for deploying this Guidance
 
 | AWS service  | Dimensions | Cost [USD] |
 | ----------- | ------------ | ------------ |
-| Amazon API Gateway | 1,000,000 REST API calls per month  | $ 3.50month |
-| Amazon Cognito | 1,000 active users per month without advanced security feature | $ 0.00 |
+| Step Functions | |	$0.07 |
+| Lambda	| |	$140.00 |
+| DynamoDB | |	$2.00 |
+| Amazon S3 |	Transfer cost |	$5.00 |
+| Additional services: Amazon SQS, Amazon SNS, AWS Glue, CloudWatch	| |	$6.50 |
+|	| Total:	| $153.57 [USD] |
 
 ## Prerequisites 
 
