@@ -1,0 +1,9 @@
+packages:
+  - backend/**
+  - shared/**
+  - cli
+  - settings
+  - tools/**
+  - infra
+  - ui
+  - '!infra/cdk.out/**'

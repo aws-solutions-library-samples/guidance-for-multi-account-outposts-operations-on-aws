@@ -1,0 +1,10 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "aws-lambda": ["./node_modules/@types/aws-lambda"]
+    }
+  },
+  "include": ["lib/**/*.ts"],
+  "exclude": ["cdk.out", "node_modules", "**/node_modules/*", "**/dist/**"]
+}

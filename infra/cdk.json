@@ -1,0 +1,7 @@
+{
+  "app": "npx ts-node --prefer-ts-exts lib/index.ts --compiler typescript-cached-transpile",
+  "build": "pnpm -r build && pnpm -r bundle",
+  "context": {
+    "@aws-cdk/customresources:installLatestAwsSdkDefault": false
+  }
+}

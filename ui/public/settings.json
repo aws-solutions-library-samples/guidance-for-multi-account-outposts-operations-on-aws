@@ -1,0 +1,21 @@
+{
+  "branding": {
+    "login": {
+      "title": "Local dev",
+      "subtitle": "Local dev"
+    },
+    "main": {
+      "title": "Local dev"
+    },
+    "page": {
+      "title": "Local dev"
+    }
+  },
+  "settings": {
+    "autoLogoutTimeoutInMinutes": 30,
+    "autoTokenRefreshInMinutes": 60,
+    "version": "0.0.1",
+    "versionDisclaimerHeader": "Local dev disclaimer header",
+    "versionDisclaimerContent": "Local dev disclaimer content"
+  }
+}
