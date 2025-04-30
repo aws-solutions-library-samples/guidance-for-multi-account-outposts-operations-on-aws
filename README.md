@@ -1,4 +1,4 @@
-# Guidance for Automated Provisioning of Application-Ready Amazon EKS Clusters
+# Guidance for Multi Account AWS Outposts Operations 
 
 ## Table of Contents
 
