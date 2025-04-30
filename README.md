@@ -1,4 +1,4 @@
-# Guidance for Multi Account AWS Outposts Operations 
+# Guidance for Multi Account Outposts Operations on AWS
 
 ## Table of Contents
 
@@ -210,13 +210,13 @@ Multi Account Outposts Operations Guide is supported in the following AWS Region
 
 ### Prerequisites
 
-An AWS Outpost configured with:
-* One account
-    * Called the Customer account
+An AWS Outpost appliance configured with:
+* One AWS account
+    * Called the `Customer` account
     * Owns the Outpost
 * One or more accounts
-    * Called the Consumer accounts
-    * Share their Amazon CloudWatch metrics with the Customer account
+    * Called the `Consumer` accounts
+    * Share their Amazon CloudWatch metrics with the `Customer` account
 
 * A local machine with the following installed:
     * Node.js v20.x
@@ -226,10 +226,8 @@ An AWS Outpost configured with:
 
 ### Deployment process overview
 
-Before you launch the Guidance, review the cost, architecture, security,
-and other considerations discussed in this guide. Follow the
-step-by-step instructions in this section to configure and deploy the
-Guidance into your account.
+Before you launch the Guidance, review the cost, architecture, security, and other considerations discussed in this guide. Follow the
+step-by-step instructions in this section to configure and deploy the Guidance into your account.
 
 1. Configure AWS Command Line Interface (CLI) 
 2. Clone the sample code repository to your local machine
