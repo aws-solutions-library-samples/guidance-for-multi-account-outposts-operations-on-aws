@@ -123,6 +123,7 @@ We recommend creating a budget through AWS Cost Explorer to help manage costs. P
 
 #### Multi Account Outposts Operation Solution Cost 
 The following table provides a sample cost breakdown for deploying this guidance with the default parameters in the us-east-1 (N. Virginia) Region for one month. This estimate is based on the AWS Pricing Calculator output for the full deployment as per the guidance.
+Note: The following cost table does not include the cost of using the AWS Outposts rack. Customers will have to procure an Outpost rack inorder to deploy this solution. 
 
 | AWS service | Dimensions | Cost, month [USD] |
 | --- | --- | --- |
