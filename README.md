@@ -118,29 +118,25 @@ At its core, the solution deploys an Amazon EKS cluster within a custom Amazon V
 
 ### Cost
 
-You are responsible for the cost of the AWS services used while running this guidance. 
-As of August 2024, the cost for running this guidance with the default settings in the US WEST (Oregon) Region is approximately **$447.47/month**.
+You are responsible for the cost of the AWS services used while running this guidance. As of May 2025, the cost for running this guidance with the default settings in the US WEST (Oregon) Region is approximately $98.50/month.
+We recommend creating a budget through AWS Cost Explorer to help manage costs. Prices are subject to change. For full details, refer to the pricing webpage for each AWS service used in this guidance.
 
-We recommend creating a [budget](https://alpha-docs-aws.amazon.com/awsaccountbilling/latest/aboutv2/budgets-create.html) through [AWS Cost Explorer](http://aws.amazon.com/aws-cost-management/aws-cost-explorer/) to help manage costs. Prices are subject to change. For full details, refer to the pricing webpage for each AWS service used in this guidance.
+#### Multi Account Outposts Operation Solution Cost 
+The following table provides a sample cost breakdown for deploying this guidance with the default parameters in the us-east-1 (N. Virginia) Region for one month. This estimate is based on the AWS Pricing Calculator output for the full deployment as per the guidance.
 
-### Sample cost table
-
-The following table provides a sample cost breakdown for deploying this guidance with the default parameters in the `us-east-1` (N. Virginia) Region for one month. This estimate is based on the AWS Pricing Calculator output for the full deployment as per the guidance.
-
-| **AWS service** | Dimensions | Cost, month [USD] |
-|-----------------|------------|-------------------|
-| Amazon EKS | 1 cluster | $73.00 |
-| Amazon VPC | 3 NAT Gateways | $98.67 |
-| Amazon EC2 | 2 m6g.large instances | $112.42 |
-| Amazon Managed Service for Prometheus (AMP) | Metric samples, storage, and queries | $100.60 |
-| Amazon Managed Grafana (AMG) | Metrics visualization - Editor and Viewer users | $14.00 |
-| Amazon EBS | gp2 storage volumes and snapshots | $17.97 |
-| Application Load Balancer | 1 ALB for workloads | $16.66 |
-| Amazon VPC | Public IP addresses | $3.65 |
-| AWS Key Management Service (KMS) | Keys and requests | $7.00 |
-| Amazon CloudWatch | Metrics | $3.00 |
-| Amazon ECR | Data storage | $0.50 |
-| **TOTAL** |  | **$447.47/month** |
+| AWS service | Dimensions | Cost, month [USD] |
+| --- | --- | --- |
+| AWS Lambda | Event Processing & Intervention Handler: 100,000 invocations/month, 512MB memory, 500ms avg duration | 20.00 |
+| Amazon CloudWatch | 25 custom metrics, log storage 10GB, API requests | 30.00 |
+| AWS API Gateway | 1M API calls/month, 1 API, data transfer 50GB | 35.00 |
+| Amazon SNS | 100,000 messages/month, standard topic | 0.50 |
+| AWS EventBridge | 1M custom events/month, 1 event bus | 1.00 |
+| AWS WAF | 1 web ACL, 2 rules, 1M requests/month | 7.00 |
+| Amazon S3 | Web UI static content: 1GB storage, 100K requests | 0.50 |
+| AWS IAM Identity Center | User authentication and management | free |
+| AWS Resource Access Manager | Resource sharing between accounts | free |
+| Amazon Virtual Private Cloud (VPC) | 1 VPC, 2 subnets, data transfer 50GB | 4.50 |
+| TOTAL |  | 98.50 |
 
 For a more accurate estimate based on your specific configuration and usage patterns, we recommend using the [AWS Pricing Calculator](https://calculator.aws).
 
