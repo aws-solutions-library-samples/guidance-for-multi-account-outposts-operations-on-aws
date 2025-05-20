@@ -98,16 +98,21 @@ At its core, the solution deploys an Amazon EKS cluster within a custom Amazon V
 
 ### AWS services in this Guidance
 
-- [AWS Outposts](https://aws.amazon.com/outposts/)
-- [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
-- [Amazon Simple Storage Service (S3)](https://aws.amazon.com/s3/)
-- [AWS Web Application Firewall (WAF)](https://aws.amazon.com/waf/)
-- [AWS IAM Identity Center](https://aws.amazon.com/iam/identity-center/)
-- [AWS Lambda](https://aws.amazon.com/lambda/)
-- [Amazon EventBridge](https://aws.amazon.com/eventbridge/)
-- [Amazon Simple Notification Service (SNS)](https://aws.amazon.com/sns/)
-- [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/)
-- [AWS CloudTrail](https://aws.amazon.com/cloudtrail/)
+| AWS Service | Role | Description |
+| --- | --- | --- |
+| [AWS EventBridge](https://aws.amazon.com/eventbridge/) | Core service | Routes operational events and notifications for Outposts resources |
+| [AWS Lambda](https://aws.amazon.com/lambda/) | Core service | Executes event processing and intervention handling for automated remediation |
+| [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/) | Core service | Monitors resources and manages alert configurations for capacity management |
+| [AWS IAM Identity Center](https://aws.amazon.com/iam/identity-center/) | Core service | Manages user authentication and access control for the web UI |
+| [Amazon SNS](https://aws.amazon.com/sns/) | Core service | Handles message delivery between Event Processing and Intervention Handler Lambda functions |
+| [AWS API Gateway](https://aws.amazon.com/api-gateway/) | Supporting service | Hosts APIs and routes requests from web UI to Lambda handlers |
+| [AWS WAF](https://aws.amazon.com/waf/) | Supporting service | Provides IP-based access control for the web interface |
+| [AWS RAM](https://aws.amazon.com/ram/) | Supporting service | Enables resource sharing between owner and consumer accounts |
+| [IAM Roles](https://aws.amazon.com/iam/)  | Supporting service | Manages cross-account permissions and access controls |
+| [Amazon S3](https://aws.amazon.com/s3/) | Supporting service | Hosts web UI static content |
+| [Amazon EC2 on Outposts](https://aws.amazon.com/outposts/)  | Supporting service | Managed resource on Outposts rack |
+| [Amazon EBS on Outposts](https://aws.amazon.com/outposts/)  | Supporting service | Managed resource on Outposts rack |
+| [Amazon S3 on Outposts](https://aws.amazon.com/s3/outposts/) | Supporting service | Managed resource on Outposts rack |
 
 ## Plan your deployment
 
