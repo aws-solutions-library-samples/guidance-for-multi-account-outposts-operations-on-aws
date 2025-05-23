@@ -247,7 +247,7 @@ For further examples, refer to [Dynamic Object and Rule Extensions for AWS Netwo
 -->
 ### Deployment Instructions
 
-Please refer to [Full Implementation Guide](TBD) for detailed instructions for all deployment options.
+Please refer to [Full Implementation Guide](https://implementationguides.kits.eventoutfitters.aws.dev/account-outposts-0401/compute/multi-account-outposts-operations.html) for detailed instructions for all deployment options.
 
 ## License
 
