@@ -76,8 +76,6 @@ Organizations like universities, government research labs, and educational insti
 
 This section provides a reference implementation architecture diagram for the components deployed with this Guidance.
 
-At its core, the solution deploys an Amazon EKS cluster within a custom Amazon VPC. This VPC is configured with public and private subnets across multiple Availability Zones for high availability and resilience.
-
 ### Architecture Diagram
 
 <div align="center">
