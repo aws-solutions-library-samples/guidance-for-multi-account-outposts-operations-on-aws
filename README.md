@@ -13,6 +13,7 @@
   - [Third-Party Tools](#third-party-tools)
 3. [Deployment Steps](#deploy-the-guidance)
 4. [License](#license)
+5. [Notice](#notice)
 
 ## Overview
 
@@ -135,7 +136,7 @@ Note: The following cost table does not include the cost of using the AWS Outpos
 | AWS IAM Identity Center | User authentication and management | free |
 | AWS Resource Access Manager | Resource sharing between accounts | free |
 | Amazon Virtual Private Cloud (VPC) | 1 VPC, 2 subnets, data transfer 50GB | 4.50 |
-| TOTAL |  | 98.50 |
+| **TOTAL** |  | **\$98.50** |
 
 For a more accurate estimate based on your specific configuration and usage patterns, we recommend using the [AWS Pricing Calculator](https://calculator.aws).
 
@@ -246,6 +247,10 @@ For further examples, refer to [Dynamic Object and Rule Extensions for AWS Netwo
 ### Deployment Instructions
 
 Please refer to [Full Implementation Guide](https://implementationguides.kits.eventoutfitters.aws.dev/account-outposts-0401/compute/multi-account-outposts-operations.html) for detailed instructions for all deployment options.
+
+## Notice:
+
+Customers are responsible for making their own independent assessment of the information in this Guidance. This Guidance: (a) is for informational purposes only, (b) represents AWS current product offerings and practices, which are subject to change without notice, and (c) does not create any commitments or assurances from AWS and its affiliates, suppliers or licensors. AWS products or services are provided “as is” without warranties, representations, or conditions of any kind, whether express or implied. AWS responsibilities and liabilities to its customers are controlled by AWS agreements, and this Guidance is not part of, nor does it modify, any agreement between AWS and its customers.
 
 ## License
 
