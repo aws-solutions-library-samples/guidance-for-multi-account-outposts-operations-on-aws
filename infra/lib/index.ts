@@ -8,7 +8,7 @@ import 'regenerator-runtime';
 
 import { getStageConfig } from '@amzn/ee-config';
 import { AwsPrototypingChecks } from '@aws/pdk/pdk-nag';
-import { App, Aspects, Stage } from 'aws-cdk-lib';
+import { App, Aspects, Stage, Tags } from 'aws-cdk-lib';
 import { AwsSolutionsChecks } from 'cdk-nag';
 
 import { CoreInfraLint } from './linting/core-infra-lint';
@@ -36,6 +36,12 @@ const app = new App();
  * @see https://docs.aws.amazon.com/cdk/v2/guide/environments.html for details
  */
 const mainStage = new Stage(app, config.namespace, { env: { region: config.awsRegion, account: config.awsAccount } });
+
+/**
+ * Solution identification tags
+ */
+Tags.of(mainStage).add('SolutionId', 'SO9606');
+Tags.of(mainStage).add('SolutionName', 'Multi Account Outposts Operations on AWS');
 
 /**
  * Infrastructure linting
