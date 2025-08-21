@@ -19,7 +19,11 @@ import { TokenService } from './token.service';
 @Global()
 @Module({
   imports: [
-    HttpModule,
+    HttpModule.register({
+      timeout: 5000,
+      maxRedirects: 0,
+      validateStatus: (status) => status < 400,
+    }),
     ContextModule,
     PassportModule,
     JwtModule.registerAsync({ useClass: JwtOptionsProviderService }),
