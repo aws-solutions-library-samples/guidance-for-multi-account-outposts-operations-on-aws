@@ -2,18 +2,24 @@
 
 ## Table of Contents
 
-1. [Overview](#overview)
-  - [Features and Benefits](#features-and-benefits)
-  - [Use cases](#use-cases) 
-  - [Architecture](#architecture-overview)
-  - [AWS services in this Guidance](#aws-services-in-this-guidance)
-  - [Cost](#cost)
-2. [Prerequisites](#prerequisites)
-  - [Operating System](#operating-system)
-  - [Third-Party Tools](#third-party-tools)
-3. [Deployment Steps](#deploy-the-guidance)
-4. [License](#license)
-5. [Notice](#notice)
+<!--
+- [Plan Your Deployment](#plan-your-deployment)
+    - [AWS Services in this Guidance](#aws-services-in-this-guidance)
+    - [Cost](#cost)
+    - [Sample Cost Table](#sample-cost-table)
+-->    
+- [Overview](#overview)
+   - [Features and Benefits](#features-and-benefits)
+   - [Use cases](#use-cases) 
+   - [Architecture](#architecture-overview)
+   - [AWS services in this Guidance](#aws-services-in-this-guidance)
+   - [Cost](#cost)
+- [Prerequisites](#prerequisites)
+   - [Operating System](#operating-system)
+   - [Third-Party Tools](#third-party-tools)
+- [Deployment Steps](#deploy-the-guidance)
+- [Notice](#notice)
+- [License](#license)
 
 ## Overview
 
@@ -246,7 +252,7 @@ For further examples, refer to [Dynamic Object and Rule Extensions for AWS Netwo
 -->
 ### Deployment Instructions
 
-Please refer to [Full Implementation Guide](https://implementationguides.kits.eventoutfitters.aws.dev/account-outposts-0401/compute/multi-account-outposts-operations.html) for detailed instructions for all deployment options.
+Please refer to [Implementation Guide](https://implementationguides.kits.eventoutfitters.aws.dev/account-outposts-0401/compute/multi-account-outposts-operations.html) for detailed instructions for all deployment, validation and uninstall options.
 
 ## Notice:
 
