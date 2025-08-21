@@ -123,12 +123,12 @@ This section provides a reference implementation architecture diagram for the co
 
 ### Cost
 
-You are responsible for the cost of the AWS services used while running this guidance. As of May 2025, the cost for running this guidance with the default settings in the US WEST (Oregon) Region is approximately $98.50/month.
+You are responsible for the cost of the AWS services used while running this guidance. As of Augist 2025, the cost for running this guidance with the default settings in the US-WEST (Oregon) `us-west-2` Region is approximately **$98.50/month**.
 We recommend creating a budget through AWS Cost Explorer to help manage costs. Prices are subject to change. For full details, refer to the pricing webpage for each AWS service used in this guidance.
 
 #### Multi Account Outposts Operation Solution Cost 
-The following table provides a sample cost breakdown for deploying this guidance with the default parameters in the us-east-1 (N. Virginia) Region for one month. This estimate is based on the AWS Pricing Calculator output for the full deployment as per the guidance.
-Note: The following cost table does not include the cost of using the AWS Outposts rack. Customers will have to procure an Outpost rack inorder to deploy this solution. 
+The following table provides a sample cost breakdown for deploying this guidance with the default parameters in the us-east-1 (N. Virginia) Region for one month. This estimate is based on the AWS Pricing Calculator output for the full deployment as per the guidance. <br/>
+>Note: The following cost table does not include the cost of using the AWS Outposts rack appliance. Customers will have to procure an Outpost rack in order to deploy this solution. 
 
 | AWS service | Dimensions | Cost, month [USD] |
 | --- | --- | --- |
