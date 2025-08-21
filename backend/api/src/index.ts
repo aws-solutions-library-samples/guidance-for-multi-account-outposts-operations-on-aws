@@ -38,6 +38,11 @@ async function bootstrap() {
   // Prevent x-powered-by: Express being returned since attackers can use this for fingerprinting
   expressApp.disable('x-powered-by');
 
+   // Mitigate body-parser DoS vulnerability by disabling URL encoding
+
+  expressApp.use(express.urlencoded({ extended: false, limit: '1mb', parameterLimit: 100 }));
+  expressApp.use(express.json({ limit: '1mb' }));
+
   const app = await NestFactory.create(ApiHandlerModule, new ExpressAdapter(expressApp), { logger });
 
   app
