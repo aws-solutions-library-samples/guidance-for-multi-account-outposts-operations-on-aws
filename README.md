@@ -252,7 +252,7 @@ For further examples, refer to [Dynamic Object and Rule Extensions for AWS Netwo
 -->
 ### Deployment Instructions
 
-Please refer to [Implementation Guide](https://implementationguides.kits.eventoutfitters.aws.dev/account-outposts-0401/compute/multi-account-outposts-operations.html) for detailed instructions for all deployment, validation and uninstall options.
+Please refer to [Implementation Guide](https://implementationguides.kits.eventoutfitters.aws.dev/account-outposts-0401/compute/multi-account-outposts-operations.html) for detailed instructions for guidance deployment, validation, troubleshooting and uninstall options.
 
 ## Notice:
 
@@ -260,6 +260,6 @@ Customers are responsible for making their own independent assessment of the inf
 
 ## License
 
-This library is licensed under the MIT-0 License. See the LICENSE file.
+This library is licensed under the MIT-0 License. See the [LICENSE](./LICENSE) file.
 Need to clarify on the licensing model for this. 
 
