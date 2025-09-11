@@ -48,7 +48,7 @@ const localUiUrl = 'http://localhost:3000';
 export class DeploymentStack extends Stack {
   constructor(scope: IConstruct, id: string, props: DeploymentStackProps) {
     super(scope, id, {
-      description: 'Contains resources that perform cross-stack actions after every deployment',
+      description: 'Contains resources that perform cross-stack actions after every deployment (SO9606)',
     });
 
     const allowedUrls = [props.websiteUrl];

@@ -32,7 +32,7 @@ export class ApiStack extends Stack {
 
   constructor(scope: IConstruct, id: string, props: ApiStackProps) {
     super(scope, id, {
-      description: 'Contains the API and core Dynamo DB tables',
+      description: 'Contains the API and core Dynamo DB tables (SO9606)',
     });
 
     this.apiHandler = new ApiHandlerLambda(this, 'ApiHandler', {});

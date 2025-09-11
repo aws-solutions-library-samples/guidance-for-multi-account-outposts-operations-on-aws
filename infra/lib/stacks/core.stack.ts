@@ -23,7 +23,7 @@ export class CoreStack extends Stack {
 
   constructor(scope: IConstruct, id: string, props: CoreStackProps) {
     super(scope, id, {
-      description: 'Core resources',
+      description: 'Core resources (SO9606)',
     });
 
     const removalPolicy = props.config.isDevelopmentEnv ? RemovalPolicy.DESTROY : RemovalPolicy.RETAIN;

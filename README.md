@@ -252,7 +252,7 @@ For further examples, refer to [Dynamic Object and Rule Extensions for AWS Netwo
 -->
 ### Deployment Instructions
 
-Please refer to [Implementation Guide](https://implementationguides.kits.eventoutfitters.aws.dev/account-outposts-0401/compute/multi-account-outposts-operations.html) for detailed instructions for guidance deployment, validation, troubleshooting and uninstall options.
+Please refer to [Implementation Guide](https://aws-solutions-library-samples.github.io/compute/multi-account-outposts-operations-on-aws.html) for detailed instructions for guidance deployment, validation, troubleshooting and uninstall options.
 
 ## Notice:
 

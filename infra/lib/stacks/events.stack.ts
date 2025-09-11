@@ -30,7 +30,7 @@ export class EventsStack extends Stack {
 
   constructor(scope: IConstruct, id: string, props: EventsStackProps) {
     super(scope, id, {
-      description: 'Cross account events and aggregation',
+      description: 'Cross account events and aggregation (SO9606)',
     });
 
     this.eventBus = new EventBus(this, 'TenantsBus', {
