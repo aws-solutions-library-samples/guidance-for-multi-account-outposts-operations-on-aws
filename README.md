@@ -88,7 +88,7 @@ This section provides a reference implementation architecture diagram for the co
 <div align="center">
 <img src="assets/multi-account-outposts-architecture.jpg" width=70%> 
 <br/>
-<i>Figure 1:  Multi Account Outposts Operations  </i>
+<i>Figure 1:  Multi Account Outposts Operations - Reference Architecture  </i>
 </div>
 
 ### Architecture Steps
@@ -126,7 +126,8 @@ This section provides a reference implementation architecture diagram for the co
 You are responsible for the cost of the AWS services used while running this guidance. As of Augist 2025, the cost for running this guidance with the default settings in the US-WEST (Oregon) `us-west-2` Region is approximately **$98.50/month**.
 We recommend creating a budget through AWS Cost Explorer to help manage costs. Prices are subject to change. For full details, refer to the pricing webpage for each AWS service used in this guidance.
 
-#### Multi Account Outposts Operation Solution Cost 
+#### Multi Account Outposts Operation Guidance Cost 
+
 The following table provides a sample cost breakdown for deploying this guidance with the default parameters in the us-east-1 (N. Virginia) Region for one month. This estimate is based on the AWS Pricing Calculator output for the full deployment as per the guidance. <br/>
 >Note: The following cost table does not include the cost of using the AWS Outposts rack appliance. Customers will have to procure an Outpost rack in order to deploy this solution. 
 
@@ -187,14 +188,11 @@ Security Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-p
 
 ## Supported AWS Regions
 
-This Guidance uses the **AWS Outposts** service, which is not
-currently available in all AWS Regions. You must launch this solution in
-an AWS Region where **AWS Outposts** is available. For the most
-current availability of AWS services by Region, refer to the [AWS
-Regional Services
-List](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/)
+This Guidance uses the **AWS Outposts** service, which is not currently available in all AWS Regions. You must launch this solution in
+an AWS Region where **AWS Outposts** service is available. For the most current availability of AWS services by Region, refer to the 
+[AWS Regional Services List](https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/)
 
-Multi Account Outposts Operations Guide is supported in the following AWS Regions:
+Guidance for Multi Account Outposts Operations on AWS is supported in the following AWS Regions:
 
 | **Region Name**  | | 
 |-----------|------------|
@@ -212,7 +210,6 @@ Multi Account Outposts Operations Guide is supported in the following AWS Region
 |EU (London) | Asia Pacific (Osaka) |
 |Europe (Paris)  | Asia Pacific (Mumbai) |
 
-
 ## Deploy the Guidance
 
 ### Prerequisites
@@ -225,7 +222,7 @@ An AWS Outpost appliance configured with:
     * Called the `Consumer` accounts
     * Share their Amazon CloudWatch metrics with the `Customer` account
 
-* A local machine with the following installed:
+* A local machine with the following software installed:
     * Node.js v20.x
     * pnpm v8.0.0+
     * AWS CLI v2.15.45+
@@ -233,7 +230,7 @@ An AWS Outpost appliance configured with:
 
 ### Deployment process overview
 
-Before you launch the Guidance, review the cost, architecture, security, and other considerations discussed in this guide. Follow the
+Before you launch the Guidance, review the cost, architecture, security, and other considerations discussed above. Follow the
 step-by-step instructions in this section to configure and deploy the Guidance into your account.
 
 1. Configure AWS Command Line Interface (CLI) 
@@ -252,7 +249,7 @@ For further examples, refer to [Dynamic Object and Rule Extensions for AWS Netwo
 -->
 ### Deployment Instructions
 
-Please refer to [Implementation Guide](https://aws-solutions-library-samples.github.io/compute/multi-account-outposts-operations-on-aws.html) for detailed instructions for guidance deployment, validation, troubleshooting and uninstall options.
+Please refer to the [Implementation Guide](https://aws-solutions-library-samples.github.io/compute/multi-account-outposts-operations-on-aws.html) for detailed instructions for guidance deployment, validation, troubleshooting and uninstall options.
 
 ## Notice:
 
