@@ -42,10 +42,12 @@
     }
   },
   "devDependencies": {
-    "esbuild": "0.19.2",
+    "esbuild": "^0.25.9",
     "typescript": "~5.0.4"
   },
   "dependencies": {
-    "@aws-sdk/credential-providers": "^3.835.0"
+    "@aws-sdk/credential-providers": "^3.835.0",
+    "@js-utility/object": "^1.0.22",
+    "js-object-utilities": "^2.2.1"
   }
 }
