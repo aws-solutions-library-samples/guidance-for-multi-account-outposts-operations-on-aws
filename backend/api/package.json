@@ -43,7 +43,7 @@
     "@nestjs/passport": "^10.0.3",
     "@nestjs/platform-express": "^10.0.0",
     "@nestjs/swagger": "^7.1.10",
-    "@node-saml/passport-saml": "^5.0.0",
+    "@node-saml/passport-saml": "^5.1.0",
     "axios": "^1.4.0",
     "cache-manager": "5.0.0",
     "class-transformer": "^0.5.1",
